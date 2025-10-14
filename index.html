@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Super Choice Vending — Free Vending Machines for NYC Locations</title>
+  <meta name="description" content="Free, full‑service vending machines for offices, gyms, apartments, hotels, schools, and more. Cashless payments, weekly restocks, and transparent commission payouts." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --brand:#111827; --accent:#0ea5e9; }
+    html,body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji',sans-serif}
+    .glass{backdrop-filter:saturate(180%) blur(12px); background:rgba(255,255,255,.75)}
+    .card{border:1px solid rgba(17,24,39,.08); box-shadow:0 10px 25px rgba(0,0,0,.06)}
+    .badge{border:1px solid rgba(17,24,39,.12)}
+  </style>
+
+  <!-- JSON‑LD: Organization/LocalBusiness (fill in real details later) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Super Choice Vending",
+    "url":"https://superchoicevending.com/",
+    "telephone":"+1-917-555-0137",
+    "areaServed":["New York City","Brooklyn","Queens","Manhattan","Bronx","Staten Island"],
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Brooklyn",
+      "addressRegion":"NY",
+      "postalCode":"11201",
+      "addressCountry":"US"
+    },
+    "sameAs":["https://x.com/superchoicevend"],
+    "image":"https://superchoicevending.com/og.jpg",
+    "openingHours":"Mo-Fr 08:00-20:00",
+    "paymentAccepted":["Cash","Credit Card","Mobile Payments"]
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 glass">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 font-extrabold text-xl tracking-tight">
+        <span class="inline-block w-2.5 h-6 rounded-full" style="background:var(--accent)"></span>
+        Super Choice Vending
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#services" class="hover:text-slate-600">Services</a>
+        <a href="#industries" class="hover:text-slate-600">Who We Serve</a>
+        <a href="#process" class="hover:text-slate-600">How It Works</a>
+        <a href="#commission" class="hover:text-slate-600">Commission</a>
+        <a href="#contact" class="hover:text-slate-600">Contact</a>
+      </nav>
+      <a href="#contact" class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 text-white hover:opacity-90">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2s-4 12-10 10C6 10 2 14 2 14s8 8 18-12Z"/></svg>
+        (917) 555‑0137
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-sky-100/80 via-white to-transparent" aria-hidden="true"></div>
+    <div class="max-w-7xl mx-auto px-4 pt-16 pb-10 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Free Vending Machines for NYC Locations</h1>
+        <p class="mt-4 text-lg text-slate-600">We install, stock, service, and pay commissions. Modern machines with card & mobile pay. Zero cost. Zero hassle.</p>
+        <div class="mt-6 flex flex-wrap gap-2">
+          <span class="badge px-3 py-1 rounded-full text-sm">No‑Cost Install</span>
+          <span class="badge px-3 py-1 rounded-full text-sm">Cashless Payments</span>
+          <span class="badge px-3 py-1 rounded-full text-sm">Weekly Restocks</span>
+          <span class="badge px-3 py-1 rounded-full text-sm">Transparent Payouts</span>
+        </div>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="#contact" class="px-5 py-3 rounded-xl bg-slate-900 text-white text-center font-semibold hover:opacity-90">Get a Free Machine</a>
+          <a href="#commission" class="px-5 py-3 rounded-xl bg-white card text-center font-semibold hover:bg-slate-50">See Commission Terms</a>
+        </div>
+        <p class="mt-4 text-sm text-slate-500">Typical locations: apartments, offices, gyms, hotels, schools, warehouses, auto shops.</p>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/3] rounded-2xl card bg-white p-6 flex items-center justify-center">
+          <div class="text-center">
+            <div class="mx-auto w-20 h-20 rounded-2xl bg-slate-900 mb-4"></div>
+            <p class="font-semibold">Snack • Drink • Combo • MicroMarket</p>
+            <p class="text-slate-500 text-sm">Cash, card, tap‑to‑pay, Apple/Google Pay</p>
+          </div>
+        </div>
+        <div class="absolute -bottom-6 -left-6 rotate-1 bg-white card px-4 py-3 rounded-xl text-sm">NYC • Brooklyn • Queens</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section id="industries" class="py-14">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Who We Serve</h2>
+      <p class="mt-2 text-slate-600">If you have steady foot traffic (75+ people/day), we can likely place a machine.</p>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="card rounded-2xl p-5"><p class="font-semibold">Apartments & Condos</p><p class="text-sm text-slate-500">Lobbies, laundry rooms, rec spaces</p></div>
+        <div class="card rounded-2xl p-5"><p class="font-semibold">Offices & Warehouses</p><p class="text-sm text-slate-500">Breakrooms, loading docks</p></div>
+        <div class="card rounded-2xl p-5"><p class="font-semibold">Gyms & Schools</p><p class="text-sm text-slate-500">Healthy options available</p></div>
+        <div class="card rounded-2xl p-5"><p class="font-semibold">Hotels & Auto Shops</p><p class="text-sm text-slate-500">24/7 access, cashless</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services / Equipment -->
+  <section id="services" class="py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Machines & Tech</h2>
+      <p class="mt-2 text-slate-600">Modern, energy‑efficient equipment with remote monitoring and real‑time inventory.</p>
+      <div class="mt-8 grid md:grid-cols-2 xl:grid-cols-4 gap-5">
+        <div class="card rounded-2xl p-6">
+          <p class="text-sm uppercase tracking-wide text-slate-500">Snack</p>
+          <h3 class="font-semibold text-lg">Glass‑front snack machines</h3>
+          <ul class="mt-3 text-sm list-disc pl-5 text-slate-600">
+            <li>Chips, bars, cookies, nuts</li>
+            <li>Vend sensors prevent mis‑vends</li>
+            <li>LED lighting, cashless terminal</li>
+          </ul>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <p class="text-sm uppercase tracking-wide text-slate-500">Drink</p>
+          <h3 class="font-semibold text-lg">Refrigerated beverage machines</h3>
+          <ul class="mt-3 text-sm list-disc pl-5 text-slate-600">
+            <li>Water, soda, energy, cold brew</li>
+            <li>Multi‑price, vend‑ready cans & bottles</li>
+            <li>Remote temp monitoring</li>
+          </ul>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <p class="text-sm uppercase tracking-wide text-slate-500">Combo</p>
+          <h3 class="font-semibold text-lg">Snack + drink combo units</h3>
+          <ul class="mt-3 text-sm list-disc pl-5 text-slate-600">
+            <li>Great for smaller footprints</li>
+            <li>MDB cashless + coin/bill</li>
+            <li>Telemetry for live sales</li>
+          </ul>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <p class="text-sm uppercase tracking-wide text-slate-500">MicroMarket</p>
+          <h3 class="font-semibold text-lg">Smart fridge / kiosk</h3>
+          <ul class="mt-3 text-sm list-disc pl-5 text-slate-600">
+            <li>Fresh food & higher margins</li>
+            <li>Badge/QR pay, shrink control</li>
+            <li>Great for 150+ daily users</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="py-14">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">How It Works</h2>
+      <div class="mt-8 grid md:grid-cols-4 gap-5">
+        <div class="card rounded-2xl p-6">
+          <p class="font-semibold">1) Site Check</p>
+          <p class="text-sm text-slate-600">Quick call + photos. We confirm power, access, and foot‑traffic.</p>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <p class="font-semibold">2) Free Install</p>
+          <p class="text-sm text-slate-600">We deliver, set up, and stock. No cost to you.</p>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <p class="font-semibold">3) Restock & Service</p>
+          <p class="text-sm text-slate-600">Remote monitoring + weekly routes; rapid repairs.</p>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <p class="font-semibold">4) Payouts</p>
+          <p class="text-sm text-slate-600">Transparent reports and on‑time commissions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commission -->
+  <section id="commission" class="py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Commission & Terms</h2>
+      <div class="mt-6 grid lg:grid-cols-2 gap-6">
+        <div class="card rounded-2xl p-6">
+          <p class="text-slate-600">Our standard commission depends on traffic and access:</p>
+          <ul class="mt-3 list-disc pl-5 text-slate-700 text-sm">
+            <li><span class="font-semibold">Apartments & condos:</span> 10–15% of gross sales</li>
+            <li><span class="font-semibold">Offices, warehouses, gyms:</span> 12–18% of gross sales</li>
+            <li><span class="font-semibold">Hotels / high‑traffic:</span> 15–20% of gross sales</li>
+          </ul>
+          <p class="mt-3 text-xs text-slate-500">Gross sales = the total at the reader/bill/coin before expenses. Custom deals for exclusive access or guaranteed volume.</p>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <p class="font-semibold">What’s included</p>
+          <ul class="mt-2 list-disc pl-5 text-slate-700 text-sm">
+            <li>Machine, install, and maintenance</li>
+            <li>Product sourcing & inventory</li>
+            <li>Cashless terminal & PCI compliance</li>
+            <li>Monthly sales report + payout via ACH/Zelle</li>
+          </ul>
+          <p class="mt-3 text-sm"><span class="font-semibold">Optional:</span> healthy planograms, custom pricing, charity tie‑ins, 24/7 support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="py-14">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Why Super Choice Vending</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-5">
+        <div class="card rounded-2xl p-6"><p class="font-semibold">NYC‑Proof Service</p><p class="text-sm text-slate-600">Fast restocks and repairs. We thrive in dense buildings and tight load‑ins.</p></div>
+        <div class="card rounded-2xl p-6"><p class="font-semibold">Cashless First</p><p class="text-sm text-slate-600">Apple/Google Pay & tap‑to‑pay with real‑time telemetry.</p></div>
+        <div class="card rounded-2xl p-6"><p class="font-semibold">Transparent Payouts</p><p class="text-sm text-slate-600">Clear reporting; no gimmicks, no hidden fees.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">FAQ</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6 text-sm">
+        <div class="card rounded-2xl p-6"><p class="font-semibold">How much space do you need?</p><p class="mt-1 text-slate-600">34–40" wide, 31–36" deep, 72" tall per machine; 120V outlet; ground‑floor or elevator access preferred.</p></div>
+        <div class="card rounded-2xl p-6"><p class="font-semibold">Who handles stocking and refunds?</p><p class="mt-1 text-slate-600">We do all inventory, cleaning, and customer support. Mis‑vends are credited on‑the‑spot.</p></div>
+        <div class="card rounded-2xl p-6"><p class="font-semibold">Can we request specific products?</p><p class="mt-1 text-slate-600">Yes—send requests anytime. Healthy, kosher, halal, gluten‑free options available.</p></div>
+        <div class="card rounded-2xl p-6"><p class="font-semibold">Contract length?</p><p class="mt-1 text-slate-600">Simple 12‑month agreement with 30‑day out if we don’t perform.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="card rounded-3xl p-8 md:p-12 bg-white">
+        <div class="grid md:grid-cols-5 gap-8 items-center">
+          <div class="md:col-span-3">
+            <h2 class="text-2xl md:text-3xl font-extrabold">Request a Free Machine</h2>
+            <p class="mt-2 text-slate-600 text-sm">Tell us about your location and foot‑traffic. We’ll get back within 24 hours.</p>
+            <form class="mt-6 grid sm:grid-cols-2 gap-4" action="https://formspree.io/f/your-id" onsubmit="submitLead(event)">
+              <input required name="name" placeholder="Your name" class="px-4 py-3 rounded-xl border focus:outline-none focus:ring-2 focus:ring-sky-300" />
+              <input required type="tel" name="phone" placeholder="Phone" class="px-4 py-3 rounded-xl border focus:outline-none focus:ring-2 focus:ring-sky-300" />
+              <input required type="email" name="email" placeholder="Email" class="px-4 py-3 rounded-xl border focus:outline-none focus:ring-2 focus:ring-sky-300 sm:col-span-2" />
+              <input required name="address" placeholder="Building address (borough)" class="px-4 py-3 rounded-xl border focus:outline-none focus:ring-2 focus:ring-sky-300 sm:col-span-2" />
+              <textarea name="notes" placeholder="Foot‑traffic, hours, access notes" rows="3" class="px-4 py-3 rounded-xl border focus:outline-none focus:ring-2 focus:ring-sky-300 sm:col-span-2"></textarea>
+              <button type="submit" class="px-5 py-3 rounded-xl bg-slate-900 text-white font-semibold">Get a Free Machine</button>
+              <p data-msg class="text-sm text-slate-500 self-center"></p>
+            </form>
+          </div>
+          <div class="md:col-span-2">
+            <div class="p-5 rounded-2xl bg-slate-50 border">
+              <p class="font-semibold">Contact</p>
+              <p class="text-sm text-slate-600 mt-1">Phone: (917) 555‑0137<br>Email: hello@superchoicevending.com</p>
+              <p class="font-semibold mt-4">Service Area</p>
+              <p class="text-sm text-slate-600">All five boroughs • Long Island (Nassau) • Jersey City/Hoboken</p>
+              <p class="font-semibold mt-4">Hours</p>
+              <p class="text-sm text-slate-600">Mon–Fri 8am–8pm • Weekend installs by request</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10">
+    <div class="max-w-7xl mx-auto px-4 text-sm text-slate-500 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© <span id="year"></span> Super Choice Vending. All rights reserved.</p>
+      <div class="flex gap-4">
+        <a href="#commission" class="hover:text-slate-700">Commission</a>
+        <a href="#faq" class="hover:text-slate-700">FAQ</a>
+        <a href="#contact" class="hover:text-slate-700">Contact</a>
+      </div>
+    </div>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  </footer>
+
+  <script>
+    async function submitLead(e){
+      e.preventDefault();
+      const form = e.target;
+      const endpoint = form.getAttribute('action');
+      const data = Object.fromEntries(new FormData(form));
+      const btn = form.querySelector('button[type="submit"]');
+      const msg = form.querySelector('[data-msg]');
+      btn.disabled = true; btn.textContent = 'Sending…';
+      try{
+        const res = await fetch(endpoint,{method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(data)});
+        if(res.ok){ msg.textContent = 'Thanks! We\'ll reach out within 24 hours.'; form.reset(); }
+        else{ msg.textContent = 'Something went wrong. Text us at (917) 555‑0137.'; }
+      }catch(err){ msg.textContent = 'Couldn\'t send. Please email hello@superchoicevending.com.' }
+      finally{ btn.disabled=false; btn.textContent='Get a Free Machine'; }
+    }
+  </script>
+</body>
+</html>
